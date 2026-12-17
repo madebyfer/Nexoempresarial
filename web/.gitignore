@@ -1,0 +1,23 @@
+node_modules
+dist
+.ssr
+# Dependencias
+node_modules/
+
+# Compilación
+dist/
+dist-ssr/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Referencias originales
+referencia-original/
+referencias-diseno/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
