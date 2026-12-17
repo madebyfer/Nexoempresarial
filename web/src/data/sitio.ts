@@ -1,6 +1,7 @@
 export const sitio = {
   nombre: 'Nexo Empresarial',
-  url: 'https://nexoempresarial.cl',
+  /** Dirección donde está publicada la web, sin barra final. De aquí sale también la subcarpeta (vite.config.ts). */
+  url: 'https://madebyfer.github.io/Nexoempresarial',
   correo: 'contacto@nexoempresarial.cl',
   telefono: '+56 9 2373 5392',
   whatsapp: '56923735392',

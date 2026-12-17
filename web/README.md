@@ -23,5 +23,7 @@ npm run preview   # revisa dist/ en local
 
 ## Publicación
 
-Configura el hosting para que las direcciones inexistentes respondan `404.html`.
-El dominio de las URL canónicas y del sitemap está en `src/data/sitio.ts`.
+Cada `git push` a `main` publica la web en https://madebyfer.github.io/Nexoempresarial/ (`.github/workflows/deploy.yml`).
+
+La dirección publicada está en `sitio.url`, en `src/data/sitio.ts`. De ella salen la subcarpeta, las URL canónicas y el sitemap:
+para pasar a un dominio propio, cámbiala ahí (por ejemplo `https://nexoempresarial.cl`) y configura el dominio en GitHub Pages.

@@ -12,7 +12,7 @@ const Borrador = () => <span className="rounded-full bg-violeta px-3 py-1 text-x
 
 /** Foto de portada: public/blog/<slug>.webp (1300 px) y <slug>-m.webp (700 px). */
 const Foto = ({ a, sizes }: { a: Articulo; sizes: string }) => (
-  <img src={`/blog/${a.slug}.webp`} srcSet={`/blog/${a.slug}-m.webp 700w, /blog/${a.slug}.webp 1300w`} sizes={sizes} width={1300} height={867} alt={a.portada} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover transition-transform duration-1000 ease-nexo group-hover:scale-105" />
+  <img src={`${import.meta.env.BASE_URL}blog/${a.slug}.webp`} srcSet={`${import.meta.env.BASE_URL}blog/${a.slug}-m.webp 700w, ${import.meta.env.BASE_URL}blog/${a.slug}.webp 1300w`} sizes={sizes} width={1300} height={867} alt={a.portada} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover transition-transform duration-1000 ease-nexo group-hover:scale-105" />
 )
 
 /** Portada tipo blog, con el texto sobre la fotografía. */

@@ -6,7 +6,7 @@ import { navegacion } from '../data/rutas'
 export function Marca() {
   return (
     <Link to="/" className="flex items-center gap-3 text-niebla" aria-label="Nexo Empresarial, ir al inicio">
-      <img src="/isotipo.webp" alt="" width="40" height="40" className="size-10 rounded-[10px] bg-niebla p-[5px]" />
+      <img src={`${import.meta.env.BASE_URL}isotipo.webp`} alt="" width="40" height="40" className="size-10 rounded-[10px] bg-niebla p-[5px]" />
       <span className="font-display text-[17px] font-extrabold tracking-[.02em]">
         NEXO <span className="text-[13px] font-normal tracking-[.18em] text-bruma">EMPRESARIAL</span>
       </span>
