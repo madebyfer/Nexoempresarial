@@ -1,21 +1,15 @@
-node_modules
-dist
-.ssr
 # Dependencias
 node_modules/
 
 # Compilación
 dist/
 dist-ssr/
+.ssr
 
 # Variables de entorno
 .env
 .env.*
 !.env.example
-
-# Referencias originales
-referencia-original/
-referencias-diseno/
 
 # Archivos temporales
 *.log
